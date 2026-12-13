@@ -1,0 +1,14 @@
+{
+  "accentColor": "",
+  "cssTheme": "Shiba Inu",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "canvas-cards-with-images",
+    "kanban-redesign",
+    "other-custom-checkboxes",
+    "rainbow_folder_backgrounds"
+  ],
+  "textFontFamily": "Calibri",
+  "interfaceFontFamily": "Calibri",
+  "showRibbon": true
+}

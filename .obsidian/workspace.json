@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "8be9ef9a2b6ca15c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b9d36586d79030b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4f393c89da55bb2",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b6c57163a00aa8ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "985785f97ccfb3f6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63c4f75f7c1265cd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b4cdcffb6819e0cd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "84d77476d91c0f78",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200.5
+  },
+  "right": {
+    "id": "5cb9c452cf8fe28d",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d606af414c46168",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "298719c2b04e5489",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Be Intentional.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Be Intentional"
+            }
+          },
+          {
+            "id": "3eca7f419b0396dc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Be Intentional.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Be Intentional"
+            }
+          },
+          {
+            "id": "b76ed7b0737563b4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d3a994aa6a438f11",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Be Intentional.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Be Intentional"
+            }
+          },
+          {
+            "id": "c9a6f8a6d698dd92",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "a4f393c89da55bb2",
+  "lastOpenFiles": [
+    "scripture.md",
+    "chapter_temp/Psalm 75.md",
+    "Psalm 75.md",
+    "chapter_temp/Revelation 22.md",
+    "chapter_temp/Revelation 21.md",
+    "chapter_temp/Revelation 20.md",
+    "chapter_temp/Revelation 19.md",
+    "chapter_temp/Revelation 18.md",
+    "chapter_temp/Revelation 17.md",
+    "chapter_temp/Revelation 16.md",
+    "chapter_temp/Revelation 15.md",
+    "chapter_temp/Revelation 14.md",
+    "chapter_temp/Revelation 13.md",
+    "chapter_temp/Revelation 12.md",
+    "chapter_temp/Revelation 11.md",
+    "chapter_temp/Revelation 10.md",
+    "chapter_temp/Revelation 9.md",
+    "chapter_temp/Revelation 8.md",
+    "chapter_temp/Revelation 7.md",
+    "chapter_temp/Revelation 6.md",
+    "chapter_temp/Revelation 5.md",
+    "chapter_temp/Revelation 4.md",
+    "chapter_temp/Revelation 3.md",
+    "chapter_temp/Revelation 2.md",
+    "chapter_temp/Revelation 1.md",
+    "chapter_temp/Jude 1.md",
+    "chapter_temp",
+    "book_temp",
+    "__pycache__/support.cpython-310.pyc",
+    "__pycache__",
+    "Bibliography/Scriptures/Chapters",
+    "Bibliography/Scriptures/Books",
+    "Bibliography/Scriptures",
+    "Bibliography/A Travessia",
+    "Bibliography/Intentional Paternity",
+    "Scripture_Chapters",
+    "Cyber_Security_Landscape_Diagram.jpg",
+    "Untitled.canvas",
+    "SB/Cyber_Security_Landscape_Diagram.jpg"
+  ]
+}
