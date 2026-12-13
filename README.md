@@ -18,7 +18,13 @@ python3 scripture_convert_excel_to_md.py [file_path]
 ```
 Where the `file_path` is the path to the excel file containing the scripture's verses.
 
-<!-- MISSING: DETAILS ON THE EXCEL FILE FORMAT REQUIREMENTS -->
+The excel file must be formatted as follows.
+
+<img src="excel_example.png" width="420px" height="270px">
+
+For the algorithm to work:
+1. The format must be as the shown in the image above;
+2. There must be at least one version. Although there's no imposed upper limit to the number of versions;
 
 Once it has created the files, simply open the directory in which they are as an Obsidian vault and style it as you wish. The `.obsidian` directory given here is a sample styling that you may use.
 ### 2. Features
